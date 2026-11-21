@@ -89,3 +89,4 @@
 | Apple Silicon GPU | Yes | Yes |
 | Unified memory | Yes | Yes |
 | Your ComfyUI | Desktop (8188) | MLXU (8189) |
+- audio convert mlx only took half of the original time of the audio
